@@ -1,19 +1,14 @@
 class Solution {
     public int lengthOfLastWord(String s) {
-        int i = s.length() - 1;
-        
-        // Skip trailing spaces
-        while (i >= 0 && s.charAt(i) == ' ') {
+        int i = s.length()-1;
+        while (i >= 0 && s.charAt(i) == ' '){
             i--;
         }
-        
-        int length = 0;
-        // Count characters of last word
+        int len = 0;
         while (i >= 0 && s.charAt(i) != ' ') {
-            length++;
+            len++;
             i--;
         }
-        
-        return length;
+        return len;
     }
 }
